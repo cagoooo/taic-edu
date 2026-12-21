@@ -4005,7 +4005,7 @@ buildPickUI();
 updatePickUI();
 
 // ===== C1 本土 AI 教學助理（BYO 金鑰，前端直連 Gemini）=====
-const GEMINI_MODELS = ['gemini-2.5-flash','gemini-flash-latest'];
+const GEMINI_MODELS = ['gemini-3.5-flash-lite','gemini-3.1-flash-lite','gemini-flash-latest']; // gemini-2.5-flash 已於 2026-12-01 停用，新金鑰會 404
 function getKey(){ try{ return localStorage.getItem('taic_gemini_key')||''; }catch(e){ return ''; } }
 function setKey(k){ try{ if(k) localStorage.setItem('taic_gemini_key',k); else localStorage.removeItem('taic_gemini_key'); }catch(e){} renderKeyBar(); }
 function renderKeyBar(){
